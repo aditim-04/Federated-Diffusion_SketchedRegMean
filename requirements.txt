@@ -1,0 +1,2 @@
+# Install a PyTorch build appropriate for your platform first; see README.md.
+torch>=2.8,<2.9
